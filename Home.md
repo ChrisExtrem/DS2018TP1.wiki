@@ -1,4 +1,3 @@
-Welcome to the DS2018 wiki!
 Documentacion Proyecto Diseño de Sistemas 2018
 Trabajo Practico Nro 1
 
